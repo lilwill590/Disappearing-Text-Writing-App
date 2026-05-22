@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Don't Stop Typing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div id="app">
+
+    <div id="header">
+      <span id="title">Don't Stop Typing</span>
+      <div id="status-area">
+        <span id="word-count">0 words</span>
+        <span id="timer-badge" class="idle">IDLE</span>
+      </div>
+    </div>
+
+    <div id="progress-bar-track">
+      <div id="progress-bar"></div>
+    </div>
+
+    <div id="editor-wrapper">
+      <textarea
+        id="editor"
+        placeholder="Start typing... and don't you dare stop."
+        spellcheck="false"
+        autocomplete="off"
+      ></textarea>
+      <div id="deleted-flash">— deleted —</div>
+    </div>
+
+    <p id="hint">Keep typing or lose everything. The clock starts the moment your fingers leave the keys.</p>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
